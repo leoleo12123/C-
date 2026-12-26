@@ -1,0 +1,25 @@
+{
+ "name": "C++ 通关手册",
+ "short_name": "C++通关",
+ "description": "零基础学 C++：9 章 40 课 200 页图解小课堂、400 道选择题/判断题、40 道代码填空编程题、5 个边玩边学的原创小游戏（代码积木 / 指针机器人 / 循环工厂 / 表达式厨房 / 找 Bug 大作战）、36 张速查卡、50 题全真模拟考",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#060911",
+ "theme_color": "#060911",
+ "lang": "zh-CN",
+ "icons": [
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
